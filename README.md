@@ -18,4 +18,4 @@ Acesse em produção: https://jogos-baralho.vercel.app
 - Hospedagem na Vercel
 
 ## Créditos
-- Design das cartas (costa vermelha e frentes): [Public Domain and CC0 Playing Cards](https://github.com/AustinGabriel/Public-Domain-and-CC0-Playing-Cards) por AustinGabriel.
+- Design das cartas: [Public Domain and CC0 Playing Cards](https://github.com/AustinGabriel/Public-Domain-and-CC0-Playing-Cards) por AustinGabriel.
