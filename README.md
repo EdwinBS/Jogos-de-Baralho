@@ -1,6 +1,6 @@
 # Jogos de Baralho
 
-Jogos de baralho multiplayer online para jogar com os amigos ou contra bots, direto no navegador.
+Jogos de baralho multiplayer online para jogar com os amigos direto no navegador.
 
 Acesse em produção: https://jogos-baralho.vercel.app
 
